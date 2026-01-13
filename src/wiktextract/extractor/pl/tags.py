@@ -6,7 +6,7 @@ from .models import WordEntry
 # https://pl.wiktionary.org/wiki/Kategoria:Szablony_skrótów
 TAGS = {
     "abl.": "ablative",
-    # "akust.": "",
+    "akust.": "acoustic",
     "amer.": "US",
     "aor.": "aorist",
     "arab.": "Arabic",
@@ -417,7 +417,7 @@ TOPICS = {
     # "bibliot.": "",
     "biochem.": "biochemistry",
     "biol.": "biology",
-    # "biur.": "",
+    "biur.": "office",
     "bot.": "botany",
     "bud.": "construction",
     "ceram.": "ceramics",
@@ -425,7 +425,7 @@ TOPICS = {
     "choreogr.": "choreography",
     "cukiernictwo.": "confectionery",
     "cybern.": "cybernetics",
-    # "daw.": "",
+    "daw.": "historical",
     "demogr.": "demography",
     "dendr.": "dendrology",
     "drewn.": "woodworking",
